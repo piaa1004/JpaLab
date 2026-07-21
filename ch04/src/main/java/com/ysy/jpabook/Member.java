@@ -2,7 +2,7 @@ package com.ysy.jpabook;
 
 import lombok.*;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Entity
 @Getter @Setter
